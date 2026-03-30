@@ -1,0 +1,241 @@
+export default function DemoMariscottiSeguros() {
+  const whatsappNumber = "542226689883";
+  const whatsappMessage = encodeURIComponent("Hola, quisiera consultar por un seguro.");
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+
+  const services = [
+    {
+      title: "Seguro de Auto",
+      text: "Opciones de cobertura para circular con más tranquilidad y respaldo.",
+      image: "https://iili.io/Bd2c9Xn.png",
+    },
+    {
+      title: "Seguro de Moto",
+      text: "Protección pensada para acompañarte en cada trayecto y necesidad.",
+      image: "https://iili.io/Bd2c21f.png",
+    },
+    {
+      title: "Seguro de Hogar",
+      text: "Respaldo para cuidar tu vivienda y lo que más importa todos los días.",
+      image: "https://iili.io/Bd2ayzX.png",
+    },
+  ];
+
+  const benefits = [
+    {
+      title: "Atención personalizada",
+      text: "Cada consulta se trabaja de forma cercana, clara y según tu necesidad.",
+    },
+    {
+      title: "Asesoramiento claro",
+      text: "Te ayudamos a entender cada opción para que elijas con más seguridad.",
+    },
+    {
+      title: "Acompañamiento real",
+      text: "Estamos para acompañarte antes, durante y después de contratar tu seguro.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-white text-neutral-900">
+      <header className="sticky top-0 z-50 border-b border-neutral-200/80 bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+          <div className="flex items-center gap-3">
+            <img
+              src="https://iili.io/Bd9i30v.png"
+              alt="Mariscotti Asesores de Seguros"
+              className="h-11 w-auto object-contain"
+            />
+          </div>
+          <a
+            href={whatsappLink}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-red-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5"
+          >
+            <img
+              src="https://iili.io/qBZhqGf.md.png"
+              alt="WhatsApp"
+              className="h-5 w-5 object-contain"
+            />
+            Consultar
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section className="relative overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(220,38,38,0.16),transparent_35%),radial-gradient(circle_at_bottom_left,rgba(239,68,68,0.10),transparent_30%)]" />
+          <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-2 lg:px-8">
+            <div className="relative z-10">
+              <span className="inline-flex rounded-full border border-red-200 bg-red-50 px-3 py-1 text-sm font-medium text-red-700">
+                Atención personalizada en Cañuelas
+              </span>
+              <h1 className="mt-5 max-w-xl text-4xl font-bold leading-tight tracking-tight text-neutral-950 sm:text-5xl">
+                Asesoría en seguros con un enfoque claro, cercano y profesional
+              </h1>
+              <p className="mt-5 max-w-xl text-lg leading-8 text-neutral-600">
+                Te ayudamos a encontrar la cobertura ideal para tu auto, tu moto y tu hogar, con asesoramiento claro y un trato personalizado.
+              </p>
+
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-2xl bg-red-600 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-red-200 transition hover:-translate-y-0.5"
+                >
+                  <img
+                    src="https://iili.io/qBZhqGf.md.png"
+                    alt="WhatsApp"
+                    className="h-5 w-5 object-contain"
+                  />
+                  Cotizá por WhatsApp
+                </a>
+                <a
+                  href="#seguros"
+                  className="inline-flex items-center justify-center rounded-2xl border border-neutral-300 px-6 py-3 text-base font-semibold text-neutral-800 transition hover:bg-neutral-50"
+                >
+                  Ver coberturas
+                </a>
+              </div>
+            </div>
+
+            <div className="relative z-10">
+              <div className="overflow-hidden rounded-[2rem] border border-neutral-200 bg-white shadow-2xl shadow-neutral-200">
+                <img
+                  src="https://iili.io/Bd2cvBs.png"
+                  alt="Asesora de seguros Mariscotti"
+                  className="h-[480px] w-full object-cover object-center"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="seguros" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-red-600">
+              Coberturas principales
+            </span>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-neutral-950 sm:text-4xl">
+              Seguros pensados para acompañarte en lo importante
+            </h2>
+            <p className="mt-4 text-lg leading-8 text-neutral-600">
+              Una presentación clara de las coberturas más consultadas, para que tu marca se vea ordenada, profesional y lista para recibir consultas.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {services.map((service) => (
+              <article
+                key={service.title}
+                className="overflow-hidden rounded-[2rem] border border-neutral-200 bg-white shadow-lg shadow-neutral-100"
+              >
+                <img
+                  src={service.image}
+                  alt={service.title}
+                  className="h-56 w-full object-cover"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold text-neutral-950">{service.title}</h3>
+                  <p className="mt-3 leading-7 text-neutral-600">{service.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="bg-neutral-50">
+          <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+            <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+              <div className="overflow-hidden rounded-[2rem] border border-neutral-200 bg-white shadow-lg shadow-neutral-100">
+                <img
+                  src="https://iili.io/Bd2cdqG.png"
+                  alt="Atención y asesoramiento en seguros"
+                  className="h-full min-h-[420px] w-full object-cover"
+                />
+              </div>
+
+              <div>
+                <span className="text-sm font-semibold uppercase tracking-[0.18em] text-red-600">
+                  Por qué elegirnos
+                </span>
+                <h2 className="mt-3 text-3xl font-bold tracking-tight text-neutral-950 sm:text-4xl">
+                  Cercanía, claridad y respaldo en cada consulta
+                </h2>
+                <p className="mt-4 max-w-2xl text-lg leading-8 text-neutral-600">
+                  La idea de esta demo es mostrar una presencia más sólida para tu asesoría, transmitiendo confianza desde el primer vistazo y facilitando el contacto directo por WhatsApp.
+                </p>
+
+                <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                  {benefits.map((item) => (
+                    <div
+                      key={item.title}
+                      className="rounded-[1.5rem] border border-neutral-200 bg-white p-5 shadow-sm"
+                    >
+                      <h3 className="text-lg font-semibold text-neutral-950">{item.title}</h3>
+                      <p className="mt-2 text-sm leading-6 text-neutral-600">{item.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="grid gap-6 md:grid-cols-3">
+            <img
+              src="https://iili.io/Bd2chkN.png"
+              alt="Seguros y asesoramiento"
+              className="h-72 w-full rounded-[2rem] border border-neutral-200 object-cover shadow-lg shadow-neutral-100"
+            />
+            <img
+              src="https://iili.io/Bd2cvBs.png"
+              alt="Atención Mariscotti Seguros"
+              className="h-72 w-full rounded-[2rem] border border-neutral-200 object-cover shadow-lg shadow-neutral-100"
+            />
+            <img
+              src="https://iili.io/Bd2c9Xn.png"
+              alt="Protección para auto"
+              className="h-72 w-full rounded-[2rem] border border-neutral-200 object-cover shadow-lg shadow-neutral-100"
+            />
+          </div>
+        </section>
+
+        <section className="pb-24">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <div className="rounded-[2rem] bg-neutral-950 px-6 py-12 text-white shadow-2xl shadow-neutral-300 sm:px-10">
+              <div className="mx-auto max-w-3xl text-center">
+                <span className="inline-flex rounded-full border border-white/15 bg-white/5 px-3 py-1 text-sm font-medium text-white/80">
+                  Cañuelas
+                </span>
+                <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+                  Una forma más clara y profesional de recibir consultas
+                </h2>
+                <p className="mt-4 text-lg leading-8 text-white/75">
+                  Esta demo está pensada para mostrar cómo podría verse tu asesoría de seguros en web, con una imagen más sólida, ordenada y orientada a generar contacto directo.
+                </p>
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-8 inline-flex items-center justify-center gap-2 rounded-2xl bg-white px-6 py-3 text-base font-semibold text-neutral-950 transition hover:-translate-y-0.5"
+                >
+                  <img
+                    src="https://iili.io/qBZhqGf.md.png"
+                    alt="WhatsApp"
+                    className="h-5 w-5 object-contain"
+                  />
+                  Hablar por WhatsApp
+                </a>
+                <p className="mt-4 text-sm text-white/60">+54 2226 68-9883</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
